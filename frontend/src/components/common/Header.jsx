@@ -46,15 +46,21 @@ const Header = () => {
             </div>
 
             <div style={{ display: 'flex', gap: '20px', alignItems: 'center' }}>
-                <button style={{
-                    background: 'none', border: 'none', cursor: 'pointer', color: '#4b5563',
-                    fontWeight: 600, fontSize: '0.9rem', display: 'flex', alignItems: 'center', gap: '6px'
-                }}>
+                <button
+                    onClick={() => window.open('https://github.com/Cy-nape/FOSSEE--Osdag/blob/main/README.md', '_blank')}
+                    style={{
+                        background: 'none', border: 'none', cursor: 'pointer', color: '#4b5563',
+                        fontWeight: 600, fontSize: '0.9rem', display: 'flex', alignItems: 'center', gap: '6px'
+                    }}
+                >
                     Documentation
                 </button>
                 <div style={{ width: '1px', height: '20px', background: '#e5e7eb' }}></div>
                 <div style={{ display: 'flex', gap: '10px' }}>
-                    <div style={{ width: '32px', height: '32px', borderRadius: '50%', background: '#f3f4f6', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer' }}>
+                    <div
+                        onClick={() => window.open('https://github.com/Cy-nape', '_blank')}
+                        style={{ width: '32px', height: '32px', borderRadius: '50%', background: '#f3f4f6', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer' }}
+                    >
                         <Github size={18} color="#374151" />
                     </div>
                     <div style={{ width: '32px', height: '32px', borderRadius: '50%', background: '#f3f4f6', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer' }}>
