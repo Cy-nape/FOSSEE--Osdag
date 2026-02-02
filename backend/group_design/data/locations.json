@@ -1,0 +1,22 @@
+[
+  {
+    "state": "Assam",
+    "districts": ["Guwahati"]
+  },
+  {
+    "state": "Delhi",
+    "districts": ["New Delhi"]
+  },
+  {
+    "state": "Maharashtra",
+    "districts": ["Mumbai"]
+  },
+  {
+    "state": "Karnataka",
+    "districts": ["Bangalore"]
+  },
+  {
+    "state": "Tamil Nadu",
+    "districts": ["Chennai"]
+  }
+]

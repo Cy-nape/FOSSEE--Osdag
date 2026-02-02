@@ -1,0 +1,11 @@
+State,District,Zone,ZoneFactor
+Assam,Guwahati,V,0.36
+Delhi,New Delhi,IV,0.24
+Maharashtra,Mumbai,III,0.16
+Karnataka,Bangalore,II,0.10
+Tamil Nadu,Chennai,III,0.16
+West Bengal,Kolkata,III,0.16
+Gujarat,Bhuj,V,0.36
+Punjab,Amritsar,IV,0.24
+Rajasthan,Jaipur,II,0.10
+Uttar Pradesh,Lucknow,III,0.16

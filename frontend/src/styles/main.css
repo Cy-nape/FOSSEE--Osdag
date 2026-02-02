@@ -1,0 +1,149 @@
+:root {
+  /* All White & Light Palette */
+  --primary-color: #38bdf8;
+  /* Lighter Sky Blue */
+  --primary-hover: #0284c7;
+
+  --secondary-color: #94a3b8;
+  /* Light Blue Grey */
+
+  --panel-bg: #ffffff;
+  /* Pure White Panels */
+
+  --text-main: #334155;
+  /* Soft Slate */
+  --text-secondary: #64748b;
+
+  /* User Legend Palette */
+  --info-color: #7e22ce;
+  /* Purple */
+  --dropdown-color: #2563eb;
+  /* Blue */
+  --checkbox-color: #f97316;
+  /* Orange */
+  --popup-color: #fbbf24;
+  /* Yellow/Gold */
+
+  --border-color: #f1f5f9;
+  /* Very Light Grey */
+  --error-color: #ef4444;
+  --success-color: #10b981;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(14, 165, 233, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(14, 165, 233, 0.15);
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  color: var(--text-main);
+  min-height: 100vh;
+  /* Solid White Background */
+  background-color: #ffffff;
+  background-image: none;
+}
+
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Typography Enhancements */
+h1,
+h2,
+h3,
+h4,
+.btn,
+.tab-item {
+  font-family: 'Outfit', sans-serif;
+  /* Distinct heading font */
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 0;
+  color: var(--text-main);
+  letter-spacing: -0.02em;
+}
+
+/* Header Gradient Text */
+h1,
+h2.gradient-text {
+  background: linear-gradient(135deg, #0ea5e9 0%, #38bdf8 50%, #7dd3fc 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: none;
+}
+
+h3 {
+  font-weight: 600;
+  font-size: 1.25rem;
+  color: var(--text-main);
+  margin-bottom: 24px;
+  position: relative;
+  display: inline-block;
+}
+
+/* Performance Optimized Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(207, 46, 46, 0.2);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.3);
+}
